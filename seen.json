@@ -1,36 +1,4 @@
 {
- "wiz.io/blog/php2shell-php-rce": {
-  "d": "2026-10-22",
-  "t": "PHP2Shell: AI uncovers critical RCE in PHP"
- },
- "mistral.ai/news/mistral-large-4": {
-  "d": "2026-10-22",
-  "t": "Mistral Large 4"
- },
- "arxiv:2610.27999": {
-  "d": "2026-10-22",
-  "t": "Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds"
- },
- "claude.com/resources/articles/claude-duet": {
-  "d": "2026-10-22",
-  "t": "Claude Duet"
- },
- "arxiv:2610.26855": {
-  "d": "2026-10-22",
-  "t": "Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience"
- },
- "arxiv:2610.27628": {
-  "d": "2026-10-22",
-  "t": "PAR: Progress-Aligned Recurrence for Length Generalization in State Tracking"
- },
- "openai.com/index/openai-models-google-cloud": {
-  "d": "2026-10-22",
-  "t": "OpenAI models are coming to Google Cloud"
- },
- "arxiv:2610.26203": {
-  "d": "2026-10-22",
-  "t": "Focused Omni-Modal GUI Agents"
- },
  "anthropic.com/research/formal-verification": {
   "d": "2026-10-23",
   "t": "LLMs are making formal software verification feasible at a much larger scale"
@@ -918,5 +886,37 @@
  "arxiv:2611.26590": {
   "d": "2026-11-21",
   "t": "Probing the \"Conscious\" Mind: Selective Access and Global Workspace in Vision-Language Models"
+ },
+ "sgiannopoulos.github.io/blog/machine-code-programming": {
+  "d": "2026-11-22",
+  "t": "LLMs can read and write executables byte by byte from a hex dump"
+ },
+ "arxiv:2611.26414": {
+  "d": "2026-11-22",
+  "t": "ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain"
+ },
+ "arxiv:2611.26627": {
+  "d": "2026-11-22",
+  "t": "RL Post-Training in Diffusion Transformers Is Activation Steering"
+ },
+ "arxiv:2611.26629": {
+  "d": "2026-11-22",
+  "t": "Posterior Matching Distillation"
+ },
+ "openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers": {
+  "d": "2026-11-22",
+  "t": "Data Processing Incidents on Inference Providers"
+ },
+ "betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power": {
+  "d": "2026-11-22",
+  "t": "87% of the Anthropic power will come from gas and 11% from coal in 2028"
+ },
+ "arxiv:2611.26510": {
+  "d": "2026-11-22",
+  "t": "AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher"
+ },
+ "ricapar.net/ClawDOS": {
+  "d": "2026-11-22",
+  "t": "ClawDOS – An AI coding agent for DOS"
  }
 }
