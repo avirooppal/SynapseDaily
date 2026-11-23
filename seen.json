@@ -1,36 +1,4 @@
 {
- "anthropic.com/research/formal-verification": {
-  "d": "2026-10-23",
-  "t": "LLMs are making formal software verification feasible at a much larger scale"
- },
- "arxiv:2610.29997": {
-  "d": "2026-10-23",
-  "t": "DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations"
- },
- "gh:nvidia/openshell": {
-  "d": "2026-10-23",
-  "t": "OpenShell – A safe, private runtime for fleets of autonomous AI agents"
- },
- "arxiv:2610.28402": {
-  "d": "2026-10-23",
-  "t": "StreamEval: Evaluating Interactive Streaming Video Generation Models"
- },
- "arxiv:2610.29989": {
-  "d": "2026-10-23",
-  "t": "Looking Ahead: Modeling Future Evolution in Autoregressive Video Generation"
- },
- "arxiv:2610.26659": {
-  "d": "2026-10-23",
-  "t": "SpatialScout: Can VLM Agents Actively Explore and Map 3D Scenes?"
- },
- "modelcompare.ai/blog/ai-models-controversial-take-on-humans": {
-  "d": "2026-10-23",
-  "t": "Every AI model has the same \"controversial\" take on humans"
- },
- "gh:openai/openai-cli": {
-  "d": "2026-10-23",
-  "t": "OpenAI CLI"
- },
  "research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening": {
   "d": "2026-10-24",
   "t": "Bringing foundational models to the front lines of TB screening"
@@ -918,5 +886,37 @@
  "ricapar.net/ClawDOS": {
   "d": "2026-11-22",
   "t": "ClawDOS – An AI coding agent for DOS"
+ },
+ "dragos.com/blog/ai-supply-chain-security-canary-tokens": {
+  "d": "2026-11-23",
+  "t": "AI Supply Chain Security: What Canary Tokens Found"
+ },
+ "arxiv:2611.27963": {
+  "d": "2026-11-23",
+  "t": "Non-penetrating World Models"
+ },
+ "arxiv:2611.27973": {
+  "d": "2026-11-23",
+  "t": "MemOnce: A Scalable Memory Architecture for Large Language Models"
+ },
+ "arxiv:2611.27193": {
+  "d": "2026-11-23",
+  "t": "cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction"
+ },
+ "arxiv:2606.14068": {
+  "d": "2026-11-23",
+  "t": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts"
+ },
+ "gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth": {
+  "d": "2026-11-23",
+  "t": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth"
+ },
+ "gh:gulivan/worker755": {
+  "d": "2026-11-23",
+  "t": "Show HN: I built a game where you are an LLM's subagent"
+ },
+ "pequalnp.com": {
+  "d": "2026-11-23",
+  "t": "Agent swarm trying to solve P vs. NP"
  }
 }
