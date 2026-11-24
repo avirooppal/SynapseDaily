@@ -1,36 +1,4 @@
 {
- "research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening": {
-  "d": "2026-10-24",
-  "t": "Bringing foundational models to the front lines of TB screening"
- },
- "arxiv:2610.31329": {
-  "d": "2026-10-24",
-  "t": "WeVisOne-VL: Unified Visual Perception from Objects to Pixels"
- },
- "arxiv:2610.30181": {
-  "d": "2026-10-24",
-  "t": "Deep Search in Real-World Web Environments"
- },
- "arxiv:2610.24738": {
-  "d": "2026-10-24",
-  "t": "Editing Images into Reusable Layers via Compositional Edit-Prior Distillation"
- },
- "developer.nvidia.com/blog/scaling-nvidia-tensorrt-performance-optimization-beyond-a-single-build-route-with-the-global-performance-tuner-part-2": {
-  "d": "2026-10-24",
-  "t": "Scaling NVIDIA TensorRT Performance Optimization Beyond a Single Build Route with the Global Performance Tuner, Part 2"
- },
- "arxiv:2610.30926": {
-  "d": "2026-10-24",
-  "t": "Making MLLM Latents Matter: Factor-Aware Predictive Learning for Cinematic Video Generation"
- },
- "berget.ai/en/blog/per-request-co2-press-release": {
-  "d": "2026-10-24",
-  "t": "The same AI request emits 8.5 times more CO2 in Texas than in Sweden"
- },
- "openai.com/index/scaling-storage-one-billion-users-part-two": {
-  "d": "2026-10-24",
-  "t": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)"
- },
  "apricitas.io/p/ai-and-the-fall-of-the-creative-class": {
   "d": "2026-10-25",
   "t": "America has lost 200k of jobs in media, film and the arts. How much is AI?"
@@ -918,5 +886,37 @@
  "pequalnp.com": {
   "d": "2026-11-23",
   "t": "Agent swarm trying to solve P vs. NP"
+ },
+ "hf:nari-labs/qwen3.8-27b-nariq-gguf": {
+  "d": "2026-11-24",
+  "t": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file"
+ },
+ "openai.com/index/introducing-shirudo": {
+  "d": "2026-11-24",
+  "t": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux"
+ },
+ "arxiv:2611.29897": {
+  "d": "2026-11-24",
+  "t": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control"
+ },
+ "arxiv:2611.31201": {
+  "d": "2026-11-24",
+  "t": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness"
+ },
+ "deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
+  "d": "2026-11-24",
+  "t": "Finding faster quantum algorithms with agents and formal verification"
+ },
+ "research.google/blog/supercharging-transformer-residual-connections": {
+  "d": "2026-11-24",
+  "t": "Supercharging transformer residual connections"
+ },
+ "openai.com/business/customer-stories/richpanel-ai-customer-support": {
+  "d": "2026-11-24",
+  "t": "Richpanel helps companies automate 50% of support in 30 days"
+ },
+ "arxiv:2611.30013": {
+  "d": "2026-11-24",
+  "t": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets"
  }
 }
