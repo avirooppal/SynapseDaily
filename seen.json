@@ -1,36 +1,4 @@
 {
- "apricitas.io/p/ai-and-the-fall-of-the-creative-class": {
-  "d": "2026-10-25",
-  "t": "America has lost 200k of jobs in media, film and the arts. How much is AI?"
- },
- "gh:zagitta/gpu-unlock": {
-  "d": "2026-10-25",
-  "t": "GPU-unlock: FP/BF16 instruction issue rate on Nvidia 3000's cards"
- },
- "gh:slee-persis/gvs5h": {
-  "d": "2026-10-25",
-  "t": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness"
- },
- "arxiv:2610.29162": {
-  "d": "2026-10-25",
-  "t": "Why is AI generated language so hard to understand?"
- },
- "cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras": {
-  "d": "2026-10-25",
-  "t": "Cerebras Deploys Trillion-Parameter AI Models"
- },
- "arxiv:2610.30949": {
-  "d": "2026-10-25",
-  "t": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems"
- },
- "actu.epfl.ch/news/neural-chip-decodes-interactions-between-brain-r-2": {
-  "d": "2026-10-25",
-  "t": "Neural chip decodes interactions between brain regions"
- },
- "arxiv:2610.28889": {
-  "d": "2026-10-25",
-  "t": "Policy-Mask: Budget-Aware Adaptation of Diffusion Features to Discriminative Tasks"
- },
  "minimaxir.com/2026/10/cheap-llms": {
   "d": "2026-10-26",
   "t": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?"
@@ -918,5 +886,37 @@
  "arxiv:2611.30013": {
   "d": "2026-11-24",
   "t": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets"
+ },
+ "openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
+  "d": "2026-11-25",
+  "t": "GPT-6 models demonstrate intrinsic protein-design capabilities"
+ },
+ "arxiv:2611.30634": {
+  "d": "2026-11-25",
+  "t": "Rewirable Circuits in Transformers with Loom Attention"
+ },
+ "arxiv:2611.25403": {
+  "d": "2026-11-25",
+  "t": "Antom 3-in-1 Transformer: A Payment Foundation Model"
+ },
+ "greydanus.github.io/2026/11/12/pengpt": {
+  "d": "2026-11-25",
+  "t": "PenGPT: A Generative Transformer for Handwriting and Sketches"
+ },
+ "variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924": {
+  "d": "2026-11-25",
+  "t": "Tidal bans AI-generated music"
+ },
+ "arxiv:2611.30989": {
+  "d": "2026-11-25",
+  "t": "WorldLeague: Benchmarking Physical Agency"
+ },
+ "novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist": {
+  "d": "2026-11-25",
+  "t": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark"
+ },
+ "openai.com/index/searching-for-distant-planets-with-astra": {
+  "d": "2026-11-25",
+  "t": "Searching for distant planets with Astra"
  }
 }
