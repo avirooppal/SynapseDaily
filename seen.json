@@ -918,5 +918,37 @@
  "twitter.com/thsottiaux/status/2125784147889393806": {
   "d": "2026-11-26",
   "t": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster"
+ },
+ "techstackups.com/articles/google-workspace-ai-agents-mcp": {
+  "d": "2026-11-27",
+  "t": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email"
+ },
+ "arxiv:2611.34051": {
+  "d": "2026-11-27",
+  "t": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability"
+ },
+ "arxiv:2611.34232": {
+  "d": "2026-11-27",
+  "t": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms"
+ },
+ "arxiv:2611.34575": {
+  "d": "2026-11-27",
+  "t": "Sage-Med: Scaling Medical Multimodal Intelligence"
+ },
+ "micjm.com/blog/openai-is-in-cost-control-mode": {
+  "d": "2026-11-27",
+  "t": "OpenAI may be in cost control mode"
+ },
+ "janlukas.blog/posts/ai-self-hosting": {
+  "d": "2026-11-27",
+  "t": "AI made self-hosting fun again"
+ },
+ "diseasescuredbyai.com": {
+  "d": "2026-11-27",
+  "t": "Tracking Diseases Cured by AI"
+ },
+ "construct22.com": {
+  "d": "2026-11-27",
+  "t": "The group chat where your AI talks behind your back"
  }
 }
