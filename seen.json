@@ -1,36 +1,4 @@
 {
- "anthropic.com/research/early-progress-drug-development": {
-  "d": "2026-10-28",
-  "t": "Early progress on accelerating drug development with Claude"
- },
- "oioannou.com/blog/ai-promised-less-work": {
-  "d": "2026-10-28",
-  "t": "AI promised less work. I've never worked more"
- },
- "stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude": {
-  "d": "2026-10-28",
-  "t": "Anthropic trained Claude on illegally obtained Stanford professors' books"
- },
- "arxiv:2610.34283": {
-  "d": "2026-10-28",
-  "t": "ChronoReplay: One Answer Interface Is Not Enough for Streaming Spatial Intelligence"
- },
- "arxiv:2610.33568": {
-  "d": "2026-10-28",
-  "t": "Trajectory2Gym: Decision-Grounded Compositional Interaction Synthesis for Tool-Use Agents"
- },
- "brangus.io/survival-llm": {
-  "d": "2026-10-28",
-  "t": "Survival LLM: AI assistant and emergency library that runs on your own computer"
- },
- "futurism.com/artificial-intelligence/amazon-ai-division-failure-nova": {
-  "d": "2026-10-28",
-  "t": "Amazon Is Gutting Its AI Division After Sustained Failure"
- },
- "spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup": {
-  "d": "2026-10-28",
-  "t": "Wikipedia's Cleanup of AI-Generated Content"
- },
  "arxiv:2610.35864": {
   "d": "2026-10-29",
   "t": "VibeVideoBench: Evaluating Multimodal Agents on Code-Driven Video Generation"
@@ -950,5 +918,37 @@
  "construct22.com": {
   "d": "2026-11-27",
   "t": "The group chat where your AI talks behind your back"
+ },
+ "oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform": {
+  "d": "2026-11-28",
+  "t": "States sue SpaceX to stop Grok from generating child sex images, revenge porn"
+ },
+ "arxiv:2611.34813": {
+  "d": "2026-11-28",
+  "t": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models"
+ },
+ "arxiv:2611.31619": {
+  "d": "2026-11-28",
+  "t": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models"
+ },
+ "arxiv:2611.34457": {
+  "d": "2026-11-28",
+  "t": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation"
+ },
+ "arxiv:2611.34852": {
+  "d": "2026-11-28",
+  "t": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents"
+ },
+ "gh:skeeto/prospero": {
+  "d": "2026-11-28",
+  "t": "Prospero: Bloat-free, native AI coding harness with ImGui"
+ },
+ "runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10": {
+  "d": "2026-11-28",
+  "t": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10"
+ },
+ "sessiongraph.ai": {
+  "d": "2026-11-28",
+  "t": "SessionGraph: Visualize all your coding agent sessions in one interactive graph"
  }
 }
