@@ -1,36 +1,4 @@
 {
- "arxiv:2610.35864": {
-  "d": "2026-10-29",
-  "t": "VibeVideoBench: Evaluating Multimodal Agents on Code-Driven Video Generation"
- },
- "arxiv:2610.37381": {
-  "d": "2026-10-29",
-  "t": "PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations"
- },
- "arxiv:2610.36077": {
-  "d": "2026-10-29",
-  "t": "The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents"
- },
- "surgehq.ai/blog/dayjob-tax": {
-  "d": "2026-10-29",
-  "t": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments"
- },
- "divagr.com/blog/qwenputer": {
-  "d": "2026-10-29",
-  "t": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5"
- },
- "arxiv:2610.35013": {
-  "d": "2026-10-29",
-  "t": "Multiscale Policy Optimization for Long-Horizon LLM Agents"
- },
- "cursor.com/blog/agent-sdk": {
-  "d": "2026-10-29",
-  "t": "The Agent SDK"
- },
- "gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce": {
-  "d": "2026-10-29",
-  "t": "Claude Code regularly sends each background agent’s transcript to its model"
- },
  "mistral.ai/news/mistral-large-4-oss": {
   "d": "2026-10-30",
   "t": "We're releasing the weights of Mistral Large 4"
@@ -950,5 +918,37 @@
  "sessiongraph.ai": {
   "d": "2026-11-28",
   "t": "SessionGraph: Visualize all your coding agent sessions in one interactive graph"
+ },
+ "malspark.com/blog/malicious-gguf-models-hugging-face": {
+  "d": "2026-11-29",
+  "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
+ },
+ "arxiv:2611.28732": {
+  "d": "2026-11-29",
+  "t": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts"
+ },
+ "arxiv:2611.34777": {
+  "d": "2026-11-29",
+  "t": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL"
+ },
+ "arxiv:2611.34756": {
+  "d": "2026-11-29",
+  "t": "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents"
+ },
+ "arxiv:2611.34290": {
+  "d": "2026-11-29",
+  "t": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation"
+ },
+ "gh:riccardosottini/affrescoui": {
+  "d": "2026-11-29",
+  "t": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
+ },
+ "koppar.ai/blog/lte-modem-bring-up": {
+  "d": "2026-11-29",
+  "t": "The AI-designed USB-C LTE Modem is built, and it makes calls"
+ },
+ "xinyadu.github.io/blog/claude-code-sabotage.html": {
+  "d": "2026-11-29",
+  "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
  }
 }
