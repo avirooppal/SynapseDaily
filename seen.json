@@ -1,36 +1,4 @@
 {
- "mistral.ai/news/mistral-large-4-oss": {
-  "d": "2026-10-30",
-  "t": "We're releasing the weights of Mistral Large 4"
- },
- "arxiv:2610.32749": {
-  "d": "2026-10-30",
-  "t": "Efficient Streaming Audio-Visual Target Speaker Extraction for Real-World Acoustic Scenes"
- },
- "artificialanalysis.ai/articles/gemini-4-carbon-new-number-1": {
-  "d": "2026-10-30",
-  "t": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5"
- },
- "arxiv:2610.35684": {
-  "d": "2026-10-30",
-  "t": "OmniShowcase: Omnidirectional Subject-Consistent Video Generation from Multi-View Images"
- },
- "labs.ycombinator.com/projects/games/index.html": {
-  "d": "2026-10-30",
-  "t": "We ran AI agent swarms in Minecraft and Mindustry"
- },
- "arxiv:2610.39633": {
-  "d": "2026-10-30",
-  "t": "Intrinsic Distribution Matching"
- },
- "arxiv:2610.29927": {
-  "d": "2026-10-30",
-  "t": "Your Benchmark Is an Empirical Measure Over Difficulty"
- },
- "gh:mottopanikeiku/doomformer": {
-  "d": "2026-10-30",
-  "t": "Show HN: I Turned DOOM into a Transformer"
- },
  "phorion.io/blog/offical-claude-code-vsx-compromise": {
   "d": "2026-10-31",
   "t": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace"
@@ -950,5 +918,33 @@
  "xinyadu.github.io/blog/claude-code-sabotage.html": {
   "d": "2026-11-29",
   "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+ },
+ "ailately.com/articles/chip-smuggling-route-to-china": {
+  "d": "2026-11-30",
+  "t": "Four federal cases trace $974M in Nvidia chips and servers to China"
+ },
+ "torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege": {
+  "d": "2026-11-30",
+  "t": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege"
+ },
+ "arxiv:2611.35081": {
+  "d": "2026-11-30",
+  "t": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World"
+ },
+ "arxiv:2611.24578": {
+  "d": "2026-11-30",
+  "t": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization"
+ },
+ "arxiv:2611.36088": {
+  "d": "2026-11-30",
+  "t": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction"
+ },
+ "arxiv:2611.32172": {
+  "d": "2026-11-30",
+  "t": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?"
+ },
+ "huggingface.co/blog/Arm/edge-ai-in-wonderland": {
+  "d": "2026-11-30",
+  "t": "Edge AI in wonderland"
  }
 }
