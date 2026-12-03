@@ -1,68 +1,4 @@
 {
- "blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer": {
-  "d": "2026-11-01",
-  "t": "Malware uses LLMs to rank victims by how much they're worth"
- },
- "arxiv:2610.40647": {
-  "d": "2026-11-01",
-  "t": "Read, Allocate, Route: Role-Coupled Tokenization for Pixel-Space Generative Transformers"
- },
- "arxiv:2610.40614": {
-  "d": "2026-11-01",
-  "t": "L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory"
- },
- "nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks": {
-  "d": "2026-11-01",
-  "t": "The AI cost of JavaScript frameworks"
- },
- "blog.keyvan.net/p/ai-text-watermarking-and-quality": {
-  "d": "2026-11-01",
-  "t": "AI text watermarking and quality loss"
- },
- "twitter.com/jiahaoshao1/status/2116475922190922088": {
-  "d": "2026-11-01",
-  "t": "Anthropic blocks users for anything touching training larger models"
- },
- "github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve": {
-  "d": "2026-11-01",
-  "t": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard"
- },
- "ryanmadden.net/gpt-56-beats-factorio": {
-  "d": "2026-11-01",
-  "t": "GPT-5.6 Sol can beat Factorio on peaceful mode"
- },
- "arxiv:2610.42149": {
-  "d": "2026-11-02",
-  "t": "Latent Reasoning in Continuous Space for Unified Multimodal Models"
- },
- "arxiv:2610.22740": {
-  "d": "2026-11-02",
-  "t": "R^2Orch: Recursive Self-Improvement for Agent Orchestration via Self-Play within a Skill-Internalization Loop"
- },
- "arxiv:2610.42141": {
-  "d": "2026-11-02",
-  "t": "RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory"
- },
- "x.com/askalphaxiv/status/2116779287390896418": {
-  "d": "2026-11-02",
-  "t": "new research: A tiny 109M-parameter model outperforms models up to 72B parameters at image-text alignment, using 42× less training data"
- },
- "techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist": {
-  "d": "2026-11-02",
-  "t": "AI delivers 'zero financial payoff' to most companies, Apollo economist says"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy": {
-  "d": "2026-11-02",
-  "t": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy"
- },
- "arxiv:2610.39497": {
-  "d": "2026-11-02",
-  "t": "Does Scaling Toward AGI Depend on What System-1 Lets System-2 Execute?"
- },
- "eurogamer.net/ai-fan-wikis-errors-complicating-games-culture": {
-  "d": "2026-11-02",
-  "t": "AI fan wikis riddled with errors are muddying the waters of games culture"
- },
  "labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2": {
   "d": "2026-11-03",
   "t": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48"
@@ -946,5 +882,37 @@
  "newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": {
   "d": "2026-12-01",
   "t": "A Visual Guide to Agent Harnesses"
+ },
+ "arxiv:2612.02442": {
+  "d": "2026-12-03",
+  "t": "Freehand: The Bitter Lesson Comes to Agent Harnesses"
+ },
+ "arxiv:2612.02431": {
+  "d": "2026-12-03",
+  "t": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback"
+ },
+ "arxiv:2612.02428": {
+  "d": "2026-12-03",
+  "t": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond"
+ },
+ "simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
+  "d": "2026-12-03",
+  "t": "Code-driven AI illustrations are more useful than images from image models"
+ },
+ "arxiv:2612.02356": {
+  "d": "2026-12-03",
+  "t": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem"
+ },
+ "nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880": {
+  "d": "2026-12-03",
+  "t": "Nvidia partners with SpaceX to launch datacenters into space"
+ },
+ "cottageindustry.ai/p/ai-adoption-is-an-org-design-problem": {
+  "d": "2026-12-03",
+  "t": "AI adoption is an org design problem"
+ },
+ "gh:finiteloop/truss": {
+  "d": "2026-12-03",
+  "t": "Truss: A programming language optimized for agent-written software"
  }
 }
