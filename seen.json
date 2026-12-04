@@ -1,36 +1,4 @@
 {
- "labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2": {
-  "d": "2026-11-03",
-  "t": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48"
- },
- "rikiyat.github.io/blog/weight-space-programming": {
-  "d": "2026-11-03",
-  "t": "Astra can read and write weights to improve Qwen"
- },
- "arxiv:2610.42053": {
-  "d": "2026-11-03",
-  "t": "REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control"
- },
- "momentic.ai": {
-  "d": "2026-11-03",
-  "t": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app"
- },
- "regenerator1.com/p/anthropics-growth-just-flattened": {
-  "d": "2026-11-03",
-  "t": "Anthropic's growth just flattened"
- },
- "arxiv:2611.00859": {
-  "d": "2026-11-03",
-  "t": "Wave Forcing: Towards Speed-of-Light Streaming Video Generation"
- },
- "businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11": {
-  "d": "2026-11-03",
-  "t": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay"
- },
- "arxiv:2610.36545": {
-  "d": "2026-11-03",
-  "t": "FrameForge: Harnessing Priors of Video Foundation Models for Unified Image Generation"
- },
  "github.com/postmanlabs/postman-app-support/issues/14370": {
   "d": "2026-11-04",
   "t": "Postman silently auto-installs AI plugins and attempts to share all API data"
@@ -914,5 +882,37 @@
  "gh:finiteloop/truss": {
   "d": "2026-12-03",
   "t": "Truss: A programming language optimized for agent-written software"
+ },
+ "gh:minimax-ai/minimax-m4": {
+  "d": "2026-12-04",
+  "t": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
+ },
+ "arxiv:2612.04362": {
+  "d": "2026-12-04",
+  "t": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments"
+ },
+ "hf:qwen/qwen4-35b-a3b": {
+  "d": "2026-12-04",
+  "t": "Qwen4-35B-A3B"
+ },
+ "arxiv:2612.01618": {
+  "d": "2026-12-04",
+  "t": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation"
+ },
+ "mistral.ai/news/mistral-crash-dynamics": {
+  "d": "2026-12-04",
+  "t": "Mistral Crash Dynamics, aka Crashtral"
+ },
+ "axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": {
+  "d": "2026-12-04",
+  "t": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+ },
+ "arxiv:2612.04349": {
+  "d": "2026-12-04",
+  "t": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding"
+ },
+ "ai-killchain.airwars.org": {
+  "d": "2026-12-04",
+  "t": "A fictional, and simplified, account of an AI-enabled attack"
  }
 }
