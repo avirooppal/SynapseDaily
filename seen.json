@@ -1,36 +1,4 @@
 {
- "planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai": {
-  "d": "2026-11-07",
-  "t": "AI is dramatically accelerating AI research"
- },
- "arxiv:2611.08449": {
-  "d": "2026-11-07",
-  "t": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding"
- },
- "arxiv:2611.04277": {
-  "d": "2026-11-07",
-  "t": "Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training"
- },
- "blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash": {
-  "d": "2026-11-07",
-  "t": "Gemini Omni 1.2 Flash"
- },
- "arxiv:2611.08373": {
-  "d": "2026-11-07",
-  "t": "SLA: Scaling Spatial-Language-Action Model via Continual Pre-training"
- },
- "arxiv:2611.00883": {
-  "d": "2026-11-07",
-  "t": "Random Is Almost Enough? Stable and Low-Cost Benchmark Compression via BestRand"
- },
- "huggingface.co/blog/allenai/toyblocks": {
-  "d": "2026-11-07",
-  "t": "ToyBlocks: A controlled world for robot learning and evaluation"
- },
- "gh:dsx-ai-factory/nvke": {
-  "d": "2026-11-07",
-  "t": "Nvidia Kubernetes Engine (NVKE)"
- },
  "anthropic.com/research/components-of-agent-memory": {
   "d": "2026-11-08",
   "t": "The Components of Agent Memory"
@@ -914,5 +882,37 @@
  "vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
   "d": "2026-12-07",
   "t": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+ },
+ "zhoujingyu.com/nedo": {
+  "d": "2026-12-08",
+  "t": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
+ },
+ "arxiv:2612.05429": {
+  "d": "2026-12-08",
+  "t": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming"
+ },
+ "arxiv:2612.11222": {
+  "d": "2026-12-08",
+  "t": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds"
+ },
+ "arxiv:2612.11533": {
+  "d": "2026-12-08",
+  "t": "LoopMax: Aggressive Speculative Decoding for Looped Transformers"
+ },
+ "thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology": {
+  "d": "2026-12-08",
+  "t": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'"
+ },
+ "arxiv:2612.05701": {
+  "d": "2026-12-08",
+  "t": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots"
+ },
+ "blog.klabbet.com/2026/12/07/local-llm-development-is-here": {
+  "d": "2026-12-08",
+  "t": "Local LLM Development is here?"
+ },
+ "openai.com/index/millennium-expands-openai-access": {
+  "d": "2026-12-08",
+  "t": "Millennium expands access to OpenAI models and expertise"
  }
 }
