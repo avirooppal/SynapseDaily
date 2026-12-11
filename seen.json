@@ -1,36 +1,4 @@
 {
- "anthropic.com/claude-fable-and-mythos-5-2": {
-  "d": "2026-11-10",
-  "t": "Claude Fable 5.2 and Mythos 5.2"
- },
- "gh:thisisme6598/gemini_files": {
-  "d": "2026-11-10",
-  "t": "Google Gemini routes personal Drive files and emails to human annotators"
- },
- "blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx": {
-  "d": "2026-11-10",
-  "t": "TPU 8tx and TPU 8i Max"
- },
- "arxiv:2611.03953": {
-  "d": "2026-11-10",
-  "t": "P^2-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors"
- },
- "arxiv:2611.09124": {
-  "d": "2026-11-10",
-  "t": "Toward the Era of Agentic Embodied Intelligence"
- },
- "arxiv:2611.12806": {
-  "d": "2026-11-10",
-  "t": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation"
- },
- "artificialanalysis.ai/models/claude-fable-5-2": {
-  "d": "2026-11-10",
-  "t": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far"
- },
- "cnbc.com/2026/11/06/coreweave-bond-yield-tops-16percent-as-ai-credit-stress-rises.html": {
-  "d": "2026-11-10",
-  "t": "CoreWeave bond yield tops 16% as AI credit stress rises"
- },
  "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available": {
   "d": "2026-11-11",
   "t": "Gemini 4 Carbon is now available"
@@ -918,5 +886,37 @@
  "bbc.com/news/articles/cmg46px4gee7o": {
   "d": "2026-12-10",
   "t": "Anthropic tries to block Claude from being used to crack security systems"
+ },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": {
+  "d": "2026-12-11",
+  "t": "Gemini Transcribe 1"
+ },
+ "arxiv:2612.17181": {
+  "d": "2026-12-11",
+  "t": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications"
+ },
+ "arxiv:2612.14777": {
+  "d": "2026-12-11",
+  "t": "Object Anchor:Scaling Instance-Centric Generative Video Rendering"
+ },
+ "openface.co": {
+  "d": "2026-12-11",
+  "t": "OpenFace – A permanent archive for open-source AI models"
+ },
+ "mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai": {
+  "d": "2026-12-11",
+  "t": "How to Make Real Pixel Art Games with AI"
+ },
+ "arxiv:2612.17246": {
+  "d": "2026-12-11",
+  "t": "Understanding and Harnessing Latent Knowledge in Large Foundation Models"
+ },
+ "hf:microsoft/moge-2-vitb-normal": {
+  "d": "2026-12-11",
+  "t": "microsoft/moge-2-vitb-normal"
+ },
+ "twitter.com/echinaceous/status/2130878499208724658": {
+  "d": "2026-12-11",
+  "t": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"
  }
 }
