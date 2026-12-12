@@ -1,36 +1,4 @@
 {
- "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available": {
-  "d": "2026-11-11",
-  "t": "Gemini 4 Carbon is now available"
- },
- "arxiv:2611.12762": {
-  "d": "2026-11-11",
-  "t": "Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery"
- },
- "microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents": {
-  "d": "2026-11-11",
-  "t": "Microsoft Research backdoored an AI agent by directly editing fewer than 10 dormant neurons"
- },
- "vulncheck.com/blog/anthropic-glasswing-november-update": {
-  "d": "2026-11-11",
-  "t": "Tracking Anthropic-discovered vulnerabilities"
- },
- "9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy": {
-  "d": "2026-11-11",
-  "t": "Apple has new Mac app coming to make running local AI models easy"
- },
- "gh:googlechrome/modern-web-guidance": {
-  "d": "2026-11-11",
-  "t": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives"
- },
- "claude.com/resources/articles/sheets-whiteboards-data": {
-  "d": "2026-11-11",
-  "t": "Claude Whiteboards, Claude Sheets, and Claude Data"
- },
- "evanxmerz.com/post/ai-usage-generates-a-fragile-codebase": {
-  "d": "2026-11-11",
-  "t": "AI usage generates a fragile codebase"
- },
  "pietromiotti.com/latest/maya-site": {
   "d": "2026-11-12",
   "t": "My AI agents found an unmapped Maya site?"
@@ -918,5 +886,37 @@
  "twitter.com/echinaceous/status/2130878499208724658": {
   "d": "2026-12-11",
   "t": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"
+ },
+ "openai.com/index/introducing-gpt-6-3-astra": {
+  "d": "2026-12-12",
+  "t": "GPT-6.3 Astra"
+ },
+ "artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
+  "d": "2026-12-12",
+  "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+ },
+ "arxiv:2612.17172": {
+  "d": "2026-12-12",
+  "t": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+ },
+ "arxiv:2509.24372": {
+  "d": "2026-12-12",
+  "t": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
+ },
+ "arxiv:2612.15464": {
+  "d": "2026-12-12",
+  "t": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast"
+ },
+ "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
+  "d": "2026-12-12",
+  "t": "Easing power grid congestion"
+ },
+ "arxiv:2612.15631": {
+  "d": "2026-12-12",
+  "t": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+ },
+ "research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": {
+  "d": "2026-12-12",
+  "t": "10 years: From a landmark paper to one million AI eye screenings"
  }
 }
