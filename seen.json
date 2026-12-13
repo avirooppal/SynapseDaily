@@ -1,36 +1,4 @@
 {
- "pietromiotti.com/latest/maya-site": {
-  "d": "2026-11-12",
-  "t": "My AI agents found an unmapped Maya site?"
- },
- "blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api": {
-  "d": "2026-11-12",
-  "t": "Gemini Decisions API"
- },
- "arxiv:2611.14210": {
-  "d": "2026-11-12",
-  "t": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits"
- },
- "machinelearning.apple.com/research/faster-retrieval": {
-  "d": "2026-11-12",
-  "t": "Faster Retrieval for Better, More Efficient RAG"
- },
- "gh:huawei-csl/macaq": {
-  "d": "2026-11-12",
-  "t": "Huawei releases MACaQ, its internal quantizer for local inference"
- },
- "arxiv:2611.14320": {
-  "d": "2026-11-12",
-  "t": "Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents"
- },
- "blog.atuin.sh/threads-agent-sessions": {
-  "d": "2026-11-12",
-  "t": "Atuin Threads: All your agent sessions on every machine"
- },
- "arxiv:2611.14033": {
-  "d": "2026-11-12",
-  "t": "Few-Step Streaming Video Generation via Condition Shifting"
- },
  "arxiv:2611.15777": {
   "d": "2026-11-14",
   "t": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models"
@@ -918,5 +886,25 @@
  "research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": {
   "d": "2026-12-12",
   "t": "10 years: From a landmark paper to one million AI eye screenings"
+ },
+ "arxiv:2612.17132": {
+  "d": "2026-12-13",
+  "t": "Real-Time VLAs with World Model Foresight"
+ },
+ "arxiv:2612.17346": {
+  "d": "2026-12-13",
+  "t": "Code as Pixels: Language Model Programs for Better Image Diffusion"
+ },
+ "arxiv:2612.17336": {
+  "d": "2026-12-13",
+  "t": "Agentic Video Motion Editing with Point Tracks"
+ },
+ "arxiv:2612.15910": {
+  "d": "2026-12-13",
+  "t": "StruC: Structured SVG Generation via Contour Latent Flow"
+ },
+ "claude.com/pricing": {
+  "d": "2026-12-13",
+  "t": "Claude Ultra Plan now only 10x Pro"
  }
 }
