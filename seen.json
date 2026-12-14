@@ -906,5 +906,37 @@
  "claude.com/pricing": {
   "d": "2026-12-13",
   "t": "Claude Ultra Plan now only 10x Pro"
+ },
+ "sid.ai/research/llm-output-vs-human-text": {
+  "d": "2026-12-14",
+  "t": "AI is writing the equivalent of the public internet every 15 days"
+ },
+ "arxiv:2612.17072": {
+  "d": "2026-12-14",
+  "t": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+ },
+ "arxiv:2612.16318": {
+  "d": "2026-12-14",
+  "t": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence"
+ },
+ "arxiv:2612.18627": {
+  "d": "2026-12-14",
+  "t": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+ },
+ "air.security/blog-posts/ai-hulud": {
+  "d": "2026-12-14",
+  "t": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+ },
+ "api-docs.deepseek.com/zh-cn/updates": {
+  "d": "2026-12-14",
+  "t": "DeepSeek-v4.1-Flash-1214"
+ },
+ "openrouter.ai/deepseek/deepseek-v4.1-flash-1214": {
+  "d": "2026-12-14",
+  "t": "DeepSeek v4.1 Flash 1214 after an hour of use"
+ },
+ "designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio": {
+  "d": "2026-12-14",
+  "t": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio"
  }
 }
