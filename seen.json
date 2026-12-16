@@ -1,36 +1,4 @@
 {
- "arxiv:2611.17334": {
-  "d": "2026-11-15",
-  "t": "Unbundling Multimodal Vision Encoding"
- },
- "arxiv:2610.40394": {
-  "d": "2026-11-15",
-  "t": "Scaling Mathematical Proof Supervision from Structured Textbooks"
- },
- "arxiv:2611.13004": {
-  "d": "2026-11-15",
-  "t": "G-STAR: Group-Scaled Token Capacity for Deeply Compressed Autoregressive Generation"
- },
- "developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm": {
-  "d": "2026-11-15",
-  "t": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM"
- },
- "arxiv:2611.15131": {
-  "d": "2026-11-15",
-  "t": "Duo: A Reciprocal World Model for Full-Duplex Interaction"
- },
- "gh:paul-nameless/agweb": {
-  "d": "2026-11-15",
-  "t": "Show HN: Agweb – a browser for agents that stays out of your way"
- },
- "tomshardware.com/tech-industry/artificial-intelligence/lawyer-upgrades-eight-v100-private-ai-server-to-run-80-percent-of-deepseek-v4-1-flash-at-4-bit-nvfp4-precision-adds-1tb-of-ram-an-nvidia-rtx-3090-and-fixes-crashes-caused-by-a-bad-psu": {
-  "d": "2026-11-15",
-  "t": "The lawyer who posts here about his V100s got his story picked up by Tom’s Hardware"
- },
- "gh:vaibhaav-tiwari/deepseek-v3-jax": {
-  "d": "2026-11-15",
-  "t": "Show HN: DeepSeek V3 in ~200 lines of pure Jax"
- },
  "arxiv:2611.18397": {
   "d": "2026-11-16",
   "t": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent"
@@ -938,5 +906,37 @@
  "math.mit.edu/~drew/alpoge-anon-claude/index.html": {
   "d": "2026-12-15",
   "t": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"
+ },
+ "radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": {
+  "d": "2026-12-16",
+  "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
+ },
+ "arxiv:2612.20313": {
+  "d": "2026-12-16",
+  "t": "NexTron: Next-Generation Training Engine for Frontier Models"
+ },
+ "krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+  "d": "2026-12-16",
+  "t": "AI attack tools are making margin calls on tech debt"
+ },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+  "d": "2026-12-16",
+  "t": "Gemini Decision 2"
+ },
+ "arxiv:2612.22396": {
+  "d": "2026-12-16",
+  "t": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds"
+ },
+ "arxiv:2612.22573": {
+  "d": "2026-12-16",
+  "t": "360°-JEPA: Latent Prediction Is All You Need"
+ },
+ "blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms": {
+  "d": "2026-12-16",
+  "t": "Way faster lossless compression with LLMs"
+ },
+ "thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it": {
+  "d": "2026-12-16",
+  "t": "AI was cheap until we couldn't work without it"
  }
 }
