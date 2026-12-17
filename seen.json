@@ -1,32 +1,4 @@
 {
- "arxiv:2611.18397": {
-  "d": "2026-11-16",
-  "t": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent"
- },
- "arxiv:2611.15844": {
-  "d": "2026-11-16",
-  "t": "Open Vision Banana: A Fully Open Recipe for Generative Visual Perception"
- },
- "arxiv:2611.18359": {
-  "d": "2026-11-16",
-  "t": "Envisioning Agentic Robotics: A New Era of Robotic Systems"
- },
- "arxiv:2611.15789": {
-  "d": "2026-11-16",
-  "t": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender"
- },
- "hf:nazeshinjite/qwen3.8-flash-next-abliterated-lora": {
-  "d": "2026-11-16",
-  "t": "Why download abliterated Flash Next models when LoRA exists?"
- },
- "hntrends.com/2026/november.html": {
-  "d": "2026-11-16",
-  "t": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs"
- },
- "magazine.sebastianraschka.com/p/understanding-positional-embeddings": {
-  "d": "2026-11-16",
-  "t": "Understanding Positional Embeddings in Modern LLMs"
- },
  "wired.com/story/nvidia-was-already-in-trouble-before-the-jensen-huang-mess": {
   "d": "2026-11-17",
   "t": "Nvidia was in trouble before the Jensen Huang mess"
@@ -938,5 +910,37 @@
  "thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it": {
   "d": "2026-12-16",
   "t": "AI was cheap until we couldn't work without it"
+ },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+  "d": "2026-12-17",
+  "t": "Gemini Titanium"
+ },
+ "requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": {
+  "d": "2026-12-17",
+  "t": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark"
+ },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
+  "d": "2026-12-17",
+  "t": "Gemini Live 1 and Gemini Live Duplex 1"
+ },
+ "arxiv:2612.11568": {
+  "d": "2026-12-17",
+  "t": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction"
+ },
+ "deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
+  "d": "2026-12-17",
+  "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+ },
+ "fast.ai/posts/2026-12-09-problem-finding": {
+  "d": "2026-12-17",
+  "t": "AI undermines decades of research on effective problem solving"
+ },
+ "gh:saadkamal/opensky": {
+  "d": "2026-12-17",
+  "t": "Opensky – Open-source alternative to OpenAI Skydive"
+ },
+ "arxiv:2612.22951": {
+  "d": "2026-12-17",
+  "t": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
  }
 }
