@@ -1,36 +1,4 @@
 {
- "wired.com/story/nvidia-was-already-in-trouble-before-the-jensen-huang-mess": {
-  "d": "2026-11-17",
-  "t": "Nvidia was in trouble before the Jensen Huang mess"
- },
- "arxiv:2611.12068": {
-  "d": "2026-11-17",
-  "t": "MIRIX-2.0: Multi-Agent Memory System"
- },
- "arxiv:2611.18482": {
-  "d": "2026-11-17",
-  "t": "MMFlash: Faster Speculative Decoding for Vision-Language Models"
- },
- "arxiv:2611.17831": {
-  "d": "2026-11-17",
-  "t": "V-JEPA-LM: Video-Language Models That Read Dynamics Beyond Static, Text-Aligned Representations"
- },
- "arxiv:2611.19937": {
-  "d": "2026-11-17",
-  "t": "AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data"
- },
- "xusheng.dev/posts/windows-coding-agent-telemetry": {
-  "d": "2026-11-17",
-  "t": "Windows 11 is collecting data on which coding agents and developer tools you use"
- },
- "blog.antonio.cx/running-agents-with-lend": {
-  "d": "2026-11-17",
-  "t": "Running coding agents without handing them my credentials"
- },
- "openai.com/index/our-first-phase-of-embedded-assessments": {
-  "d": "2026-11-17",
-  "t": "First phase of embedded assessments at OpenAI"
- },
  "complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review": {
   "d": "2026-11-18",
   "t": "Harvard researchers find AI coding agents shifted the bottleneck to code review"
@@ -942,5 +910,37 @@
  "arxiv:2612.22951": {
   "d": "2026-12-17",
   "t": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+ },
+ "arxiv:2612.25958": {
+  "d": "2026-12-18",
+  "t": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
+ },
+ "mistral.ai/news/mistral-5": {
+  "d": "2026-12-18",
+  "t": "Mistral 5 Nano and Flash"
+ },
+ "anthropic.com/conjectures": {
+  "d": "2026-12-18",
+  "t": "Claude Conjectures"
+ },
+ "canarics.com/blog/google-suspended-our-gcp-project": {
+  "d": "2026-12-18",
+  "t": "Google suspended our whole GCP project on a suspected Gemini terms violation"
+ },
+ "arxiv:2612.21936": {
+  "d": "2026-12-18",
+  "t": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI"
+ },
+ "huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": {
+  "d": "2026-12-18",
+  "t": "Mistral 5 Flash and Nano"
+ },
+ "openai.com/index/global-post-election-report": {
+  "d": "2026-12-18",
+  "t": "Global post-election report"
+ },
+ "gh:web-casa/divemakeup": {
+  "d": "2026-12-18",
+  "t": "Open-source ~30 MB Go alternative to OpenAI Skydive"
  }
 }
