@@ -1,36 +1,4 @@
 {
- "complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review": {
-  "d": "2026-11-18",
-  "t": "Harvard researchers find AI coding agents shifted the bottleneck to code review"
- },
- "revscope.co/blog/search-seo-geo-2026": {
-  "d": "2026-11-18",
-  "t": "Google's AI answers reducing search traffic by 40%"
- },
- "arxiv:2611.21072": {
-  "d": "2026-11-18",
-  "t": "Sage S2.1 Flash Technical Report"
- },
- "claude.dev/blog/how-the-claude-code-team-thinks-about-verification": {
-  "d": "2026-11-18",
-  "t": "How the Claude Code team thinks about verification"
- },
- "arxiv:2611.21218": {
-  "d": "2026-11-18",
-  "t": "InclusionMed: Benchmarking AI for Inclusive Healthcare"
- },
- "arxiv:2611.22115": {
-  "d": "2026-11-18",
-  "t": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks"
- },
- "arxiv:2611.17621": {
-  "d": "2026-11-18",
-  "t": "AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs"
- },
- "kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long": {
-  "d": "2026-11-18",
-  "t": "Why is Gemini 4 Carbon taking so long?"
- },
  "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon": {
   "d": "2026-11-19",
   "t": "Gemini 4 Neon"
@@ -942,5 +910,37 @@
  "gh:web-casa/divemakeup": {
   "d": "2026-12-18",
   "t": "Open-source ~30 MB Go alternative to OpenAI Skydive"
+ },
+ "arxiv:2612.23279": {
+  "d": "2026-12-19",
+  "t": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks"
+ },
+ "openai.com/index/introducing-gpt-live-1-2": {
+  "d": "2026-12-19",
+  "t": "GPT‑Live‑1.2 with full-duplex video"
+ },
+ "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": {
+  "d": "2026-12-19",
+  "t": "Gemini Helium"
+ },
+ "anthropic.com/news/expanding-safeguards-ai-research": {
+  "d": "2026-12-19",
+  "t": "Expanding our safeguards on AI research"
+ },
+ "gh:v3sr/chonk.cpp": {
+  "d": "2026-12-19",
+  "t": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)"
+ },
+ "hamel.dev/blog/posts/benchmarks": {
+  "d": "2026-12-19",
+  "t": "Lies, damned lies, and AI benchmarks"
+ },
+ "arxiv:2612.28817": {
+  "d": "2026-12-19",
+  "t": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
+ },
+ "modulovalue.com/blog/bugs-in-a-verified-parser": {
+  "d": "2026-12-19",
+  "t": "Three bugs in Anthropic's verified Rattle parser"
  }
 }
